@@ -1,11 +1,11 @@
 # 정올 풀이 기록
 
-정답 판정을 받은 **133문제**를 정리했다. 같은 문제는 언어별로 가장 최근에 통과한 풀이를 남겼다.
+정답 판정을 받은 **157문제**를 정리했다. 같은 문제는 언어별로 가장 최근에 통과한 풀이를 남겼다.
 
-| 언어 | 출력 | 입력 | 연산자 | 조건문 | 합계 |
-|---|---:|---:|---:|---:|---:|
-| C++ | 19 | 20 | 17 | 8 | 64 |
-| Python | 18 | 21 | 21 | 9 | 69 |
+| 언어 | 출력 | 입력 | 연산자 | 조건문 | 반복문 | 합계 |
+|---|---:|---:|---:|---:|---:|---:|
+| C++ | 19 | 20 | 17 | 24 | 8 | 88 |
+| Python | 18 | 21 | 21 | 9 | 0 | 69 |
 
 문제 번호를 누르면 정올로, 풀이를 누르면 코드로 이동한다.
 
@@ -33,10 +33,19 @@
 - [19196](https://jungol.co.kr/problem/19196) · [풀이](CPP/Jungol/03_연산자/19196.cpp)　[19197](https://jungol.co.kr/problem/19197) · [풀이](CPP/Jungol/03_연산자/19197.cpp)　[19198](https://jungol.co.kr/problem/19198) · [풀이](CPP/Jungol/03_연산자/19198.cpp)　[19199](https://jungol.co.kr/problem/19199) · [풀이](CPP/Jungol/03_연산자/19199.cpp)
 - [19200](https://jungol.co.kr/problem/19200) · [풀이](CPP/Jungol/03_연산자/19200.cpp)
 
-## C++ · [04 선택제어문](CPP/Jungol/04_선택제어문) (8)
+## C++ · [04 선택제어문](CPP/Jungol/04_선택제어문) (24)
 
 - [19201](https://jungol.co.kr/problem/19201) · [풀이](CPP/Jungol/04_선택제어문/19201.cpp)　[19202](https://jungol.co.kr/problem/19202) · [풀이](CPP/Jungol/04_선택제어문/19202.cpp)　[19203](https://jungol.co.kr/problem/19203) · [풀이](CPP/Jungol/04_선택제어문/19203.cpp)　[19204](https://jungol.co.kr/problem/19204) · [풀이](CPP/Jungol/04_선택제어문/19204.cpp)
 - [19205](https://jungol.co.kr/problem/19205) · [풀이](CPP/Jungol/04_선택제어문/19205.cpp)　[19206](https://jungol.co.kr/problem/19206) · [풀이](CPP/Jungol/04_선택제어문/19206.cpp)　[19207](https://jungol.co.kr/problem/19207) · [풀이](CPP/Jungol/04_선택제어문/19207.cpp)　[19208](https://jungol.co.kr/problem/19208) · [풀이](CPP/Jungol/04_선택제어문/19208.cpp)
+- [19209](https://jungol.co.kr/problem/19209) · [풀이](CPP/Jungol/04_선택제어문/19209.cpp)　[19210](https://jungol.co.kr/problem/19210) · [풀이](CPP/Jungol/04_선택제어문/19210.cpp)　[19211](https://jungol.co.kr/problem/19211) · [풀이](CPP/Jungol/04_선택제어문/19211.cpp)　[19212](https://jungol.co.kr/problem/19212) · [풀이](CPP/Jungol/04_선택제어문/19212.cpp)
+- [19213](https://jungol.co.kr/problem/19213) · [풀이](CPP/Jungol/04_선택제어문/19213.cpp)　[19214](https://jungol.co.kr/problem/19214) · [풀이](CPP/Jungol/04_선택제어문/19214.cpp)　[19215](https://jungol.co.kr/problem/19215) · [풀이](CPP/Jungol/04_선택제어문/19215.cpp)　[19216](https://jungol.co.kr/problem/19216) · [풀이](CPP/Jungol/04_선택제어문/19216.cpp)
+- [19217](https://jungol.co.kr/problem/19217) · [풀이](CPP/Jungol/04_선택제어문/19217.cpp)　[19218](https://jungol.co.kr/problem/19218) · [풀이](CPP/Jungol/04_선택제어문/19218.cpp)　[19219](https://jungol.co.kr/problem/19219) · [풀이](CPP/Jungol/04_선택제어문/19219.cpp)　[19220](https://jungol.co.kr/problem/19220) · [풀이](CPP/Jungol/04_선택제어문/19220.cpp)
+- [19221](https://jungol.co.kr/problem/19221) · [풀이](CPP/Jungol/04_선택제어문/19221.cpp)　[19222](https://jungol.co.kr/problem/19222) · [풀이](CPP/Jungol/04_선택제어문/19222.cpp)　[19223](https://jungol.co.kr/problem/19223) · [풀이](CPP/Jungol/04_선택제어문/19223.cpp)　[19224](https://jungol.co.kr/problem/19224) · [풀이](CPP/Jungol/04_선택제어문/19224.cpp)
+
+## C++ · [05 반복제어문1](CPP/Jungol/05_반복제어문1) (8)
+
+- [19225](https://jungol.co.kr/problem/19225) · [풀이](CPP/Jungol/05_반복제어문1/19225.cpp)　[19226](https://jungol.co.kr/problem/19226) · [풀이](CPP/Jungol/05_반복제어문1/19226.cpp)　[19227](https://jungol.co.kr/problem/19227) · [풀이](CPP/Jungol/05_반복제어문1/19227.cpp)　[19228](https://jungol.co.kr/problem/19228) · [풀이](CPP/Jungol/05_반복제어문1/19228.cpp)
+- [19229](https://jungol.co.kr/problem/19229) · [풀이](CPP/Jungol/05_반복제어문1/19229.cpp)　[19230](https://jungol.co.kr/problem/19230) · [풀이](CPP/Jungol/05_반복제어문1/19230.cpp)　[19231](https://jungol.co.kr/problem/19231) · [풀이](CPP/Jungol/05_반복제어문1/19231.cpp)　[19232](https://jungol.co.kr/problem/19232) · [풀이](CPP/Jungol/05_반복제어문1/19232.cpp)
 
 ## Python · [01 출력](Python/Jungol/01_출력) (18)
 
