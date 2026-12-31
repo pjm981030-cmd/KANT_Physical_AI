@@ -4,7 +4,7 @@ Physical AI &amp; Robotics Learning Log | Python, Linux, ROS2, TurtleBot3, AI
 
 ## 정올 문제 풀이
 
-[전체 188문제와 풀이 목록](Jungol.md) · [C++ 119문제](CPP/Jungol) · [Python 69문제](Python/Jungol)
+[전체 194문제와 풀이 목록](Jungol.md) · [C++ 125문제](CPP/Jungol) · [Python 69문제](Python/Jungol)
 
 [2026-12-29 선택제어문과 반복제어문 복습](CPP/Jungol/2026-12-29.md)
 
